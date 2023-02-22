@@ -4,7 +4,7 @@ This sixteen-week project will teach you how to build a basic Todo List applicat
 
 Each lesson is an individual assignment, but you will work out of the same repository for the entire project. See instructions below for how to submit each week.
 
-[General Instructions](https://github.com/Code-the-Dream-School/react/wiki/General-Instructions)
+[General Instructions](https://github.com/Code-the-Dream-School/dove-react/wiki/General-Instructions)
 
 ## Course Calendar
 
